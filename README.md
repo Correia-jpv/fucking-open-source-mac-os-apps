@@ -2140,7 +2140,6 @@ You can see in which language an app is written. Currently there are following l
   </p>
   </details>
 
-- [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS menu bar productivity HUD with calendar, timer, and notes.
 
   **Languages:** <img src='./icons/swift-64.png' alt='Swift icon' title='Swift' height='16'/> Swift
 
