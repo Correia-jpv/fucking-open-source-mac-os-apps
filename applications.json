@@ -22109,6 +22109,24 @@
     },
     {
       "categories" : [
+        "games",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SSStingg/SWizardNeo/master/Assets/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://swizardneo.31tu.com",
+      "repo_url" : "https://github.com/SSStingg/SWizardNeo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SSStingg/SWizardNeo/master/docs/screenshots/mtp.png",
+        "https://raw.githubusercontent.com/SSStingg/SWizardNeo/master/docs/screenshots/dbibackend.png"
+      ],
+      "short_description" : "Open-source macOS app to transfer files and install games on Nintendo Switch via MTP, DBIbackend, FTP and Hekate USB.",
+      "title" : "SWizardNeo"
+    },
+    {
+      "categories" : [
         "finder",
         "menubar",
         "utilities"
