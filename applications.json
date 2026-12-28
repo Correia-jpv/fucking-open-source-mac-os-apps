@@ -16767,6 +16767,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SSStingg/Papack/main/icon1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://papack.31tu.com",
+      "repo_url" : "https://github.com/SSStingg/Papack",
+      "screenshots" : [
+        "https://papack.31tu.com/img/app-migration.jpg",
+        "https://papack.31tu.com/img/cleanup.jpg"
+      ],
+      "short_description" : "Move Mac apps and their data to an external drive, clean junk and orphan leftovers in one click, with dedicated WeChat and QQ cleanup.",
+      "title" : "Papack"
+    },
+    {
+      "categories" : [
         "downloader",
         "finance"
       ],
